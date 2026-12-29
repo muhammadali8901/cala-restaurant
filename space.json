@@ -1,0 +1,8 @@
+{
+  "description": "Restaurant reservation booking demo like SevenRooms for Cala Restaurant Karachi",
+  "entry": "client/dist/index.html",
+  "name": "Cala Restaurant Booking Demo",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "cala-restaurant-booking-demo"
+}
